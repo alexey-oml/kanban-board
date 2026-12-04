@@ -100,7 +100,7 @@ const Sidebar: React.FC = () => {
                   target='_blank'
                 >
                   <GitHubIcon className='size-6 md:size-8' />
-                  <span className='text-sky-400'>alexey-hohlov</span>
+                  <span className='text-sky-400'>alexey-oml</span>
                 </a>
               </div>
             </footer>
