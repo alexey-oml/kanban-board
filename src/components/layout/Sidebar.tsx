@@ -96,7 +96,7 @@ const Sidebar: React.FC = () => {
                 Built by
                 <a
                   className='flex items-center gap-2'
-                  href='https://github.com/alexey-hohlov'
+                  href='https://github.com/alexey-oml'
                   target='_blank'
                 >
                   <GitHubIcon className='size-6 md:size-8' />
